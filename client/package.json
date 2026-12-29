@@ -25,12 +25,12 @@
     "e2e:software": "playwright test --config playwright.software.config.ts"
   },
   "dependencies": {
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@playwright/test": "1.65.0",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "eslint": "^10.14.0",
     "prettier": "^3.9.10",
     "typescript": "~6.0.3",
